@@ -3,8 +3,7 @@ class ApiResponse{
         this.statusCode = statusCode;
         this.data = data;
         this.message = message;
-        this.success = statusCode < 400;
-        // Anything above 400 is treated as error
+        this.success = statusCode < 400;   // Anything above 400 is treated as error
     }
 }
 
